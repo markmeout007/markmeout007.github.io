@@ -58,5 +58,9 @@ Validate the completion of required identity protection measures before consider
 
 - Coordinate appropriate remediation actions, including device isolation from the network and then device reimaging or replacement, when confirmed validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
 
+7. Endpoint Security Validation
+   
+- Initiate a full antivirus scan on the affected endpoint to identify potential malicious files, malware infections, or other security threats.
   
+- Review antivirus scan results and correlate findings with the initial EDR investigation to determine whether additional remediation is necessary.
 
