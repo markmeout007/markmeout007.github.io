@@ -4,6 +4,9 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 
 
 **Microsoft Defender Endpoint**
+
+**Phishing Security Incident Investigation and Response**
+
 1. Initial Investigation and Alert Analysis
 
 - Conduct a comprehensive investigation of the security alert by reviewing the process tree, alert timeline, and associated endpoint activities within the Endpoint Detection and Response (EDR) platform.
