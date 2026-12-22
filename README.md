@@ -1,5 +1,6 @@
 # Mark Ian Abayon Career Portfolio
 This portfolio highlights my hands-on experience on the processes, documentations, and methodologies I have applied in investigating, analyzing, and responding to various security incidents using the Endpoint Detection and Response (EDR) tools deployed across my clients’ environments. 
+
 Additionally, this portfolio demonstrates my experience in Major Incident Management, highlighting the processes, responsibilities, and operational practices involved in coordinating critical incident responses, managing cross-functional technical teams, and facilitating timely service restoration across multiple client environments.
 
 
