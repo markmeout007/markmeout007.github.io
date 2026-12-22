@@ -175,3 +175,13 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 - Initiate an On-Demand Scan through CrowdStrike Falcon on the affected endpoint to identify additional malicious files, ransomware components, and other potential threats.
 
 - Review the scan results to determine whether further investigation or remediation is necessary.
+
+**Post-Remediation Monitoring and Incident Closure**
+
+- Continuously monitor the affected endpoint for recurring ransomware indicators, suspicious process executions, or additional malicious activity.
+  
+- Review CrowdStrike Falcon detection events, prevention status, and On-Demand Scan results to assess remediation effectiveness.
+
+- Verify that required containment, remediation, and recovery actions have been completed.
+
+- Document the investigation results, technical evidence, threat intelligence findings, implemented security controls, and coordination with the IT Support team.
