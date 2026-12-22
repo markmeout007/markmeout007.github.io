@@ -65,3 +65,20 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
   
 - Review antivirus scan results and correlate findings with the initial EDR investigation to determine whether additional remediation is necessary.
 
+**End-User Communication and Incident Verification**
+
+- Coordinate with the affected end user to validate the circumstances surrounding the phishing incident.
+  
+- Confirm whether the user interacted with suspicious email links, accessed potentially malicious websites, downloaded attachments, or entered credentials on suspicious webpages.
+
+- Gather relevant information from the end user to support the investigation and determine whether additional security measures are required.
+
+**Post-Incident Monitoring and Ticket Closure**
+
+- Continue monitoring the affected endpoint and associated user account for recurring alerts, suspicious network connections, or additional indicators of compromise.
+  
+- Validate the results of the full antivirus scan and confirm the completion of required containment and remediation activities.
+
+- Document investigation findings, identified indicators, actions performed, and the final security assessment in the incident ticket.
+
+- Proceed with incident closure once the investigation is complete, required remediation has been verified, and no further suspicious activities requiring investigation have been identified.
