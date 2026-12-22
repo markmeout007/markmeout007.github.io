@@ -5,7 +5,8 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 
 **Microsoft Defender Endpoint**
 
-**Phishing Security Incident Investigation and Response**
+
+**--Phishing Security Incident Investigation and Response--**
 
 **Initial Investigation and Alert Analysis**
 
