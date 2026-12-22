@@ -29,8 +29,15 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 **Indicator Blocking and Threat Containment**
 
 - Identify confirmed or high-confidence malicious URLs and IP addresses based on threat intelligence findings, reputation scores, and supporting investigation evidence.
+
+**Advanced Endpoint Investigation and Remediation**
+
+- Perform additional endpoint investigations to identify potential malicious downloads, payload execution, suspicious child processes, and other indicators of post-compromise activity.
   
-- Add validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
+- Analyze process execution behavior and associated security telemetry to determine whether the phishing attempt resulted in malware execution or unauthorized system modifications.
+
+  
+- Coordinate appropriate remediation actions, including device isolation from the network and then device reimaging or replacement, when confirmed validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
 
   
 - Document the justification for each blocked indicator, including its associated threat classification, reputation findings, and relevance to the security incident.
