@@ -44,11 +44,16 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 
 - Coordinate with the Domain Administration or Identity Management team to implement appropriate account containment and remediation measures when potential credential compromise is identified.
 
-- Security measures may include: 
+- Security measures may include:
+
 o Password Reset: Initiate a password reset to prevent unauthorized access using potentially compromised credentials.
+
 o Multi-Factor Authentication (MFA) Reset: Reset or revoke affected MFA authentication methods or tokens.
+
 o Active Session Revocation: Revoke active authentication sessions to reduce the risk of continued unauthorized access.
+
 o Microsoft Entra ID Sign-in Restriction: Temporarily block user sign-in to prevent further unauthorized authentication attempts until the account has been secured.
+
 Validate the completion of required identity protection measures before considering the account secure
 
 - Coordinate appropriate remediation actions, including device isolation from the network and then device reimaging or replacement, when confirmed validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
