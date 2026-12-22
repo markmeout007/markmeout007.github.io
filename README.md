@@ -18,3 +18,9 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 - Assess whether the affected endpoint or the user account has been compromised because of the phishing incident.
   
 - Analyze network connection logs and endpoint telemetry to determine whether the affected device successfully established connections to IP addresses associated with identified phishing URLs.
+
+3. Threat Intelligence Analysis and IOC Validation
+   
+- Utilize threat intelligence platforms, including VirusTotal and BrightCloud, to assess the reputation, threat classification, and potential maliciousness of suspicious URLs and IP addresses.
+  
+- Document threat intelligence findings with available security telemetry to distinguish potentially malicious indicators from legitimate or benign activities.
