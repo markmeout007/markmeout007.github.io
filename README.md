@@ -1,3 +1,13 @@
 # Mark Ian Abayon Career Portfolio
 This portfolio highlights my hands-on experience on the processes, documentations, and methodologies I have applied in investigating, analyzing, and responding to various security incidents using the Endpoint Detection and Response (EDR) tools deployed across my clients’ environments. 
 Additionally, this portfolio demonstrates my experience in Major Incident Management, highlighting the processes, responsibilities, and operational practices involved in coordinating critical incident responses, managing cross-functional technical teams, and facilitating timely service restoration across multiple client environments.
+
+
+**Microsoft Defender Endpoint**
+1. Initial Investigation and Alert Analysis
+Conduct a comprehensive investigation of the security alert by reviewing the process tree, alert timeline, and associated endpoint activities within the Endpoint Detection and Response (EDR) platform.
+Identify, analyze, and document suspicious URLs, IP addresses, and other potential Indicators of Compromise (IOCs) associated with the phishing incident.
+
+2. Endpoint and User Compromise Assessment
+Assess whether the affected endpoint or the user account has been compromised because of the phishing incident.
+Analyze network connection logs and endpoint telemetry to determine whether the affected device successfully established connections to IP addresses associated with identified phishing URLs.
