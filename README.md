@@ -25,3 +25,12 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 - Utilize threat intelligence platforms, including VirusTotal and BrightCloud, to assess the reputation, threat classification, and potential maliciousness of suspicious URLs and IP addresses.
   
 - Document threat intelligence findings with available security telemetry to distinguish potentially malicious indicators from legitimate or benign activities.
+
+**Indicator Blocking and Threat Containment**
+
+- Identify confirmed or high-confidence malicious URLs and IP addresses based on threat intelligence findings, reputation scores, and supporting investigation evidence.
+  
+- Add validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
+
+  
+- Document the justification for each blocked indicator, including its associated threat classification, reputation findings, and relevance to the security incident.
