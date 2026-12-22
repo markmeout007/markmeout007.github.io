@@ -7,19 +7,19 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 
 **Phishing Security Incident Investigation and Response**
 
-1. Initial Investigation and Alert Analysis
+**Initial Investigation and Alert Analysis**
 
 - Conduct a comprehensive investigation of the security alert by reviewing the process tree, alert timeline, and associated endpoint activities within the Endpoint Detection and Response (EDR) platform.
   
 - Identify, analyze, and document suspicious URLs, IP addresses, and other potential Indicators of Compromise (IOCs) associated with the phishing incident.
 
-2. Endpoint and User Compromise Assessment
+**Endpoint and User Compromise Assessment**
    
 - Assess whether the affected endpoint or the user account has been compromised because of the phishing incident.
   
 - Analyze network connection logs and endpoint telemetry to determine whether the affected device successfully established connections to IP addresses associated with identified phishing URLs.
 
-3. Threat Intelligence Analysis and IOC Validation
+**Threat Intelligence Analysis and IOC Validation**
    
 - Utilize threat intelligence platforms, including VirusTotal and BrightCloud, to assess the reputation, threat classification, and potential maliciousness of suspicious URLs and IP addresses.
   
