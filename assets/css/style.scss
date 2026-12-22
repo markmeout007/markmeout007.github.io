@@ -4,6 +4,11 @@ scss
 
 @import "{{ site.theme }}";
 
+body {
+  font-family: 'Georgia', serif;
+  color: #333333;
+}
+
 .markdown-body > h1:first-child {
   display: hide;
 }
