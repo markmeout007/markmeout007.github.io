@@ -40,6 +40,8 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
   
 - Analyze process execution behavior and associated security telemetry to determine whether the phishing attempt resulted in malware execution or unauthorized system modifications.
 
+- Coordinate appropriate remediation actions, including device isolation from the network and then device reimaging or replacement, when confirmed validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
+
 **User Account Security and Identity Protection**
 
 - Coordinate with the Domain Administration or Identity Management team to implement appropriate account containment and remediation measures when potential credential compromise is identified.
@@ -54,11 +56,9 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 
   o Microsoft Entra ID Sign-in Restriction: Temporarily block user sign-in to prevent further unauthorized authentication attempts until the account has been  secured.
 
-Validate the completion of required identity protection measures before considering the account secure
+- Validate the completion of required identity protection measures before considering the account secure
 
-- Coordinate appropriate remediation actions, including device isolation from the network and then device reimaging or replacement, when confirmed validated malicious indicators to the Indicators of Compromise (IOC) block list in Microsoft Defender for Endpoint (MDE) to prevent further communication with identified threats.
-
-7. Endpoint Security Validation
+**Endpoint Security Validation**
    
 - Initiate a full antivirus scan on the affected endpoint to identify potential malicious files, malware infections, or other security threats.
   
