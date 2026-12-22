@@ -46,13 +46,13 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 
 - Security measures may include:
 
-o Password Reset: Initiate a password reset to prevent unauthorized access using potentially compromised credentials.
+  o Password Reset: Initiate a password reset to prevent unauthorized access using potentially compromised credentials.
 
-o Multi-Factor Authentication (MFA) Reset: Reset or revoke affected MFA authentication methods or tokens.
+  o Multi-Factor Authentication (MFA) Reset: Reset or revoke affected MFA authentication methods or tokens.
 
-o Active Session Revocation: Revoke active authentication sessions to reduce the risk of continued unauthorized access.
+  o Active Session Revocation: Revoke active authentication sessions to reduce the risk of continued unauthorized access.
 
-o Microsoft Entra ID Sign-in Restriction: Temporarily block user sign-in to prevent further unauthorized authentication attempts until the account has been secured.
+  o Microsoft Entra ID Sign-in Restriction: Temporarily block user sign-in to prevent further unauthorized authentication attempts until the account has been  secured.
 
 Validate the completion of required identity protection measures before considering the account secure
 
