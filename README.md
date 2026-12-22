@@ -82,3 +82,96 @@ Additionally, this portfolio demonstrates my experience in Major Incident Manage
 - Document investigation findings, identified indicators, actions performed, and the final security assessment in the incident ticket.
 
 - Proceed with incident closure once the investigation is complete, required remediation has been verified, and no further suspicious activities requiring investigation have been identified.
+
+
+
+
+
+**CrowdStrike Falcon**
+
+**--Ransomware Security Incident Investigation and Response--**
+
+**Incident Identification and Documentation**
+- Gather and analyze security incident details from the CrowdStrike Falcon console.
+  
+- Document relevant information in the incident management ticket, including:
+
+  o Incident description and detection summary
+
+  o Suspected attack objectives
+
+  o MITRE ATT&CK tactics and techniques
+
+  o Suspicious command-line executions
+
+  o Associated file paths and process information
+
+  o File hashes (MD5, SHA-1, or SHA-256)
+
+  o Affected endpoints and associated users
+
+- Ensure that all relevant findings are accurately recorded to establish a comprehensive incident investigation record.
+
+**Security Incident Investigation and Process Analysis**
+
+- Conduct a detailed investigation of the detected ransomware activity using CrowdStrike Falcon's Process Tree and Event Timeline.
+  
+- Analyze suspicious process executions, parent-child process relationships, command-line arguments, and associated file activities.
+
+- Identify potentially malicious executables, scripts, and processes involved in the ransomware-related activity.
+
+**Threat Prevention and Ransomware Impact Assessment**
+
+- Verify whether CrowdStrike Falcon successfully detected, blocked, quarantined, or remediated the suspicious files and processes associated with the ransomware activity.
+  
+- Review available prevention events and detection details to determine whether malicious execution was successfully interrupted.
+
+- Investigate potential indicators of successful ransomware execution, including:
+
+  o Unauthorized file encryption
+
+  o Unexpected file modifications or extensions
+
+  o Suspicious file deletion or renaming activities
+
+- Determine whether the ransomware activity resulted in actual data encryption, unauthorized modifications, or other security impacts on the affected endpoint.
+
+**Threat Intelligence and File Reputation Analysis**
+
+- Perform threat intelligence analysis using reputable online security platforms, such as VirusTotal, to evaluate suspicious file hashes.
+
+- Review file reputation, malware classifications, detection results, and available behavioral indicators.
+
+- Determine whether the suspicious files represent confirmed malicious threats, potentially unwanted applications, or false positive detections
+
+**Indicator of Compromise (IOC) Blocking**
+
+- For confirmed malicious file hashes, implement the appropriate blocking action through CrowdStrike Falcon's IOC Management feature, following established security procedures.
+
+- Verify that the blocking indicators are supported by sufficient technical evidence and threat intelligence findings.
+
+- Document the justification for each blocked indicator, including its relationship to the incident, associated malicious behavior, and supporting investigation findings.
+
+**End-User Validation and IT Support Coordination**
+
+- Coordinate with the IT Support team to contact the affected end user and validate the suspicious activity. Request confirmation regarding the user's awareness of the detected file or application.
+  
+- Determine whether the suspicious file was intentionally downloaded, accessed, or executed.
+
+- If the activity was user-initiated, establish the file's intended business purpose and whether its use was authorized.
+
+**Endpoint Containment and Remediation**
+
+- If ransomware execution or unauthorized encryption is confirmed, initiate the appropriate incident containment procedures.
+  
+- Affected endpoint is placed into Network Containment through CrowdStrike Falcon to restrict network communication and reduce the risk of further compromise or lateral movement.
+
+- Coordinate with the IT Support team to arrange endpoint reimaging or replacement when necessary.
+
+**Credential Security and Endpoint Scanning**
+
+- Coordinate with the IT Support team to initiate an end-user credential reset when credential compromise is suspected or required by the incident response procedure.
+  
+- Initiate an On-Demand Scan through CrowdStrike Falcon on the affected endpoint to identify additional malicious files, ransomware components, and other potential threats.
+
+- Review the scan results to determine whether further investigation or remediation is necessary.
